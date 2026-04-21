@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-30T11:16:09.387272",
+  "results": {
+    "normal_bet_min": {
+      "wins": 5,
+      "spins": 50,
+      "wr": 10.0
+    },
+    "normal_bet_max": {
+      "wins": 6,
+      "spins": 50,
+      "wr": 12.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+.venv/
+output/*.png
+output/*.har
+__pycache__/
+*.pyc

@@ -1,0 +1,466 @@
+{
+  "game": "Fortune of Olympus (PP)",
+  "captured_at": "2026-03-29T12:34:20.824789",
+  "total_attempted": 50,
+  "valid_spins": 1,
+  "no_spin_count": 49,
+  "wins": 0,
+  "win_rate": 0.0,
+  "max_loss_streak": 1,
+  "multiplier_spins": 0,
+  "multiplier_frequency": 0.0,
+  "avg_gold_ratio": 0.0174,
+  "max_gold_ratio": 0.0174,
+  "spins": [
+    {
+      "spin": 1,
+      "time": "2026-03-29T12:29:18.276341",
+      "result": "loss",
+      "reel_diff": -67.9,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 2,
+      "time": "2026-03-29T12:29:24.580499",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 3,
+      "time": "2026-03-29T12:29:30.761052",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 4,
+      "time": "2026-03-29T12:29:36.857640",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 5,
+      "time": "2026-03-29T12:29:42.954281",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 6,
+      "time": "2026-03-29T12:29:49.036033",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 7,
+      "time": "2026-03-29T12:29:55.178169",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 8,
+      "time": "2026-03-29T12:30:01.485437",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 9,
+      "time": "2026-03-29T12:30:07.820019",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 10,
+      "time": "2026-03-29T12:30:14.049342",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 11,
+      "time": "2026-03-29T12:30:20.202521",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 12,
+      "time": "2026-03-29T12:30:26.413018",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 13,
+      "time": "2026-03-29T12:30:32.597679",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 14,
+      "time": "2026-03-29T12:30:38.802770",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 15,
+      "time": "2026-03-29T12:30:44.967856",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 16,
+      "time": "2026-03-29T12:30:51.103940",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 17,
+      "time": "2026-03-29T12:30:57.293955",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 18,
+      "time": "2026-03-29T12:31:03.582999",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 19,
+      "time": "2026-03-29T12:31:09.782832",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 20,
+      "time": "2026-03-29T12:31:16.006759",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 21,
+      "time": "2026-03-29T12:31:22.165508",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 22,
+      "time": "2026-03-29T12:31:28.280865",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 23,
+      "time": "2026-03-29T12:31:34.502384",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 24,
+      "time": "2026-03-29T12:31:40.639854",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 25,
+      "time": "2026-03-29T12:31:46.691734",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 26,
+      "time": "2026-03-29T12:31:52.882442",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 27,
+      "time": "2026-03-29T12:31:59.175797",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 28,
+      "time": "2026-03-29T12:32:05.412234",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 29,
+      "time": "2026-03-29T12:32:11.566270",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 30,
+      "time": "2026-03-29T12:32:17.749762",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 31,
+      "time": "2026-03-29T12:32:23.889454",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 32,
+      "time": "2026-03-29T12:32:30.018121",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 33,
+      "time": "2026-03-29T12:32:36.181739",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 34,
+      "time": "2026-03-29T12:32:42.260186",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 35,
+      "time": "2026-03-29T12:32:48.354317",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 36,
+      "time": "2026-03-29T12:32:54.523032",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 37,
+      "time": "2026-03-29T12:33:00.678607",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 38,
+      "time": "2026-03-29T12:33:06.930442",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 39,
+      "time": "2026-03-29T12:33:13.067440",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 40,
+      "time": "2026-03-29T12:33:19.197302",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 41,
+      "time": "2026-03-29T12:33:25.345244",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 42,
+      "time": "2026-03-29T12:33:31.510313",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 43,
+      "time": "2026-03-29T12:33:37.846059",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 44,
+      "time": "2026-03-29T12:33:43.980429",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 45,
+      "time": "2026-03-29T12:33:50.114964",
+      "result": "no_spin",
+      "reel_diff": -0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 46,
+      "time": "2026-03-29T12:33:56.238666",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 47,
+      "time": "2026-03-29T12:34:02.333686",
+      "result": "no_spin",
+      "reel_diff": 0.0,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 48,
+      "time": "2026-03-29T12:34:08.510100",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 49,
+      "time": "2026-03-29T12:34:14.650847",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    },
+    {
+      "spin": 50,
+      "time": "2026-03-29T12:34:20.824589",
+      "result": "no_spin",
+      "reel_diff": 0.1,
+      "win_bright": -126.3,
+      "gold_ratio": 0.0174,
+      "multiplier": false
+    }
+  ]
+}

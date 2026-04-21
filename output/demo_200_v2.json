@@ -1,0 +1,1811 @@
+{
+  "game": "Gates of Olympus (PP Demo)",
+  "captured_at": "2026-03-30T07:14:09.614372",
+  "total_spins": 198,
+  "wins": 21,
+  "losses": 177,
+  "win_rate": 10.6,
+  "max_loss_streak": 34,
+  "spins": [
+    {
+      "spin": 1,
+      "time": "2026-03-30T06:28:37.193691",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1414,
+      "reel_diff": 26.38,
+      "loss_streak": 1
+    },
+    {
+      "spin": 2,
+      "time": "2026-03-30T06:28:49.020861",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1155,
+      "reel_diff": 2.1,
+      "loss_streak": 2
+    },
+    {
+      "spin": 3,
+      "time": "2026-03-30T06:29:09.650439",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1556,
+      "reel_diff": 6.19,
+      "loss_streak": 0
+    },
+    {
+      "spin": 4,
+      "time": "2026-03-30T06:29:21.600923",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1202,
+      "reel_diff": 2.8,
+      "loss_streak": 1
+    },
+    {
+      "spin": 5,
+      "time": "2026-03-30T06:29:33.525282",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1624,
+      "reel_diff": 20.22,
+      "loss_streak": 0
+    },
+    {
+      "spin": 6,
+      "time": "2026-03-30T06:29:45.532293",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1306,
+      "reel_diff": 21.02,
+      "loss_streak": 1
+    },
+    {
+      "spin": 7,
+      "time": "2026-03-30T06:29:57.327416",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1183,
+      "reel_diff": 3.48,
+      "loss_streak": 2
+    },
+    {
+      "spin": 8,
+      "time": "2026-03-30T06:30:09.584954",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1188,
+      "reel_diff": 19.32,
+      "loss_streak": 3
+    },
+    {
+      "spin": 9,
+      "time": "2026-03-30T06:30:31.095544",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1137,
+      "reel_diff": 3.02,
+      "loss_streak": 4
+    },
+    {
+      "spin": 10,
+      "time": "2026-03-30T06:30:43.364454",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1437,
+      "reel_diff": 4.26,
+      "loss_streak": 5
+    },
+    {
+      "spin": 11,
+      "time": "2026-03-30T06:30:55.790967",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1233,
+      "reel_diff": 9.11,
+      "loss_streak": 6
+    },
+    {
+      "spin": 12,
+      "time": "2026-03-30T06:31:08.110849",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1166,
+      "reel_diff": 12.79,
+      "loss_streak": 7
+    },
+    {
+      "spin": 13,
+      "time": "2026-03-30T06:31:20.381785",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1104,
+      "reel_diff": 4.74,
+      "loss_streak": 8
+    },
+    {
+      "spin": 14,
+      "time": "2026-03-30T06:31:42.018977",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1509,
+      "reel_diff": 4.63,
+      "loss_streak": 9
+    },
+    {
+      "spin": 15,
+      "time": "2026-03-30T06:31:54.706043",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1368,
+      "reel_diff": 45.68,
+      "loss_streak": 10
+    },
+    {
+      "spin": 16,
+      "time": "2026-03-30T06:32:07.067356",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1162,
+      "reel_diff": 27.04,
+      "loss_streak": 11
+    },
+    {
+      "spin": 17,
+      "time": "2026-03-30T06:32:19.429168",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1417,
+      "reel_diff": 19.44,
+      "loss_streak": 12
+    },
+    {
+      "spin": 18,
+      "time": "2026-03-30T06:32:31.472977",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1235,
+      "reel_diff": 34.6,
+      "loss_streak": 13
+    },
+    {
+      "spin": 19,
+      "time": "2026-03-30T06:32:43.770667",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1293,
+      "reel_diff": 8.8,
+      "loss_streak": 14
+    },
+    {
+      "spin": 20,
+      "time": "2026-03-30T06:32:56.141795",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1279,
+      "reel_diff": 8.38,
+      "loss_streak": 15
+    },
+    {
+      "spin": 21,
+      "time": "2026-03-30T06:33:08.554026",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1192,
+      "reel_diff": 4.32,
+      "loss_streak": 16
+    },
+    {
+      "spin": 22,
+      "time": "2026-03-30T06:33:20.649810",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1554,
+      "reel_diff": 3.43,
+      "loss_streak": 0
+    },
+    {
+      "spin": 23,
+      "time": "2026-03-30T06:33:32.733150",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.143,
+      "reel_diff": 14.6,
+      "loss_streak": 1
+    },
+    {
+      "spin": 24,
+      "time": "2026-03-30T06:33:44.950914",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1188,
+      "reel_diff": 9.72,
+      "loss_streak": 2
+    },
+    {
+      "spin": 25,
+      "time": "2026-03-30T06:33:57.954612",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1409,
+      "reel_diff": 2.05,
+      "loss_streak": 3
+    },
+    {
+      "spin": 26,
+      "time": "2026-03-30T06:34:10.095909",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1154,
+      "reel_diff": 2.71,
+      "loss_streak": 4
+    },
+    {
+      "spin": 27,
+      "time": "2026-03-30T06:34:31.425497",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1373,
+      "reel_diff": 6.09,
+      "loss_streak": 5
+    },
+    {
+      "spin": 28,
+      "time": "2026-03-30T06:34:43.759300",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1202,
+      "reel_diff": 23.86,
+      "loss_streak": 6
+    },
+    {
+      "spin": 29,
+      "time": "2026-03-30T06:34:56.009301",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1473,
+      "reel_diff": 32.24,
+      "loss_streak": 7
+    },
+    {
+      "spin": 30,
+      "time": "2026-03-30T06:35:08.201010",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1175,
+      "reel_diff": 2.13,
+      "loss_streak": 8
+    },
+    {
+      "spin": 31,
+      "time": "2026-03-30T06:35:29.522069",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1479,
+      "reel_diff": 10.32,
+      "loss_streak": 9
+    },
+    {
+      "spin": 32,
+      "time": "2026-03-30T06:35:42.334901",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1233,
+      "reel_diff": 17.93,
+      "loss_streak": 10
+    },
+    {
+      "spin": 33,
+      "time": "2026-03-30T06:35:54.792049",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1188,
+      "reel_diff": 9.79,
+      "loss_streak": 11
+    },
+    {
+      "spin": 34,
+      "time": "2026-03-30T06:36:07.025861",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1445,
+      "reel_diff": 30.27,
+      "loss_streak": 12
+    },
+    {
+      "spin": 35,
+      "time": "2026-03-30T06:36:19.163452",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1265,
+      "reel_diff": 2.53,
+      "loss_streak": 13
+    },
+    {
+      "spin": 36,
+      "time": "2026-03-30T06:36:40.656488",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.141,
+      "reel_diff": 4.31,
+      "loss_streak": 14
+    },
+    {
+      "spin": 37,
+      "time": "2026-03-30T06:36:52.988078",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1241,
+      "reel_diff": 2.69,
+      "loss_streak": 15
+    },
+    {
+      "spin": 38,
+      "time": "2026-03-30T06:37:04.958222",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1405,
+      "reel_diff": 10.36,
+      "loss_streak": 16
+    },
+    {
+      "spin": 39,
+      "time": "2026-03-30T06:37:17.163266",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.15,
+      "reel_diff": 3.6,
+      "loss_streak": 17
+    },
+    {
+      "spin": 40,
+      "time": "2026-03-30T06:37:29.519643",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1288,
+      "reel_diff": 9.33,
+      "loss_streak": 18
+    },
+    {
+      "spin": 41,
+      "time": "2026-03-30T06:37:41.664466",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.145,
+      "reel_diff": 5.91,
+      "loss_streak": 19
+    },
+    {
+      "spin": 42,
+      "time": "2026-03-30T06:37:54.155827",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.119,
+      "reel_diff": 5.1,
+      "loss_streak": 20
+    },
+    {
+      "spin": 43,
+      "time": "2026-03-30T06:38:06.977552",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.145,
+      "reel_diff": 3.44,
+      "loss_streak": 21
+    },
+    {
+      "spin": 44,
+      "time": "2026-03-30T06:38:19.123618",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.15,
+      "reel_diff": 25.75,
+      "loss_streak": 22
+    },
+    {
+      "spin": 45,
+      "time": "2026-03-30T06:38:31.314601",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1277,
+      "reel_diff": 6.66,
+      "loss_streak": 23
+    },
+    {
+      "spin": 46,
+      "time": "2026-03-30T06:38:43.582271",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1416,
+      "reel_diff": 10.64,
+      "loss_streak": 24
+    },
+    {
+      "spin": 47,
+      "time": "2026-03-30T06:38:56.335269",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.141,
+      "reel_diff": 16.89,
+      "loss_streak": 25
+    },
+    {
+      "spin": 48,
+      "time": "2026-03-30T06:39:09.407588",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1227,
+      "reel_diff": 12.4,
+      "loss_streak": 26
+    },
+    {
+      "spin": 49,
+      "time": "2026-03-30T06:39:22.294327",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1623,
+      "reel_diff": 12.3,
+      "loss_streak": 0
+    },
+    {
+      "spin": 50,
+      "time": "2026-03-30T06:39:34.530804",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1188,
+      "reel_diff": 5.25,
+      "loss_streak": 1
+    },
+    {
+      "spin": 51,
+      "time": "2026-03-30T06:39:56.017916",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1436,
+      "reel_diff": 7.68,
+      "loss_streak": 2
+    },
+    {
+      "spin": 52,
+      "time": "2026-03-30T06:40:08.903934",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1265,
+      "reel_diff": 2.54,
+      "loss_streak": 3
+    },
+    {
+      "spin": 53,
+      "time": "2026-03-30T06:40:30.085602",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1643,
+      "reel_diff": 4.32,
+      "loss_streak": 0
+    },
+    {
+      "spin": 54,
+      "time": "2026-03-30T06:40:42.599961",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1241,
+      "reel_diff": 12.13,
+      "loss_streak": 1
+    },
+    {
+      "spin": 55,
+      "time": "2026-03-30T06:40:55.155601",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1438,
+      "reel_diff": 10.2,
+      "loss_streak": 2
+    },
+    {
+      "spin": 56,
+      "time": "2026-03-30T06:41:07.368262",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1231,
+      "reel_diff": 2.93,
+      "loss_streak": 3
+    },
+    {
+      "spin": 57,
+      "time": "2026-03-30T06:41:19.252133",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1293,
+      "reel_diff": 2.76,
+      "loss_streak": 4
+    },
+    {
+      "spin": 58,
+      "time": "2026-03-30T06:41:31.349717",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.117,
+      "reel_diff": 11.67,
+      "loss_streak": 5
+    },
+    {
+      "spin": 59,
+      "time": "2026-03-30T06:41:53.022096",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1184,
+      "reel_diff": 9.76,
+      "loss_streak": 6
+    },
+    {
+      "spin": 60,
+      "time": "2026-03-30T06:42:05.623786",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.145,
+      "reel_diff": 24.89,
+      "loss_streak": 7
+    },
+    {
+      "spin": 61,
+      "time": "2026-03-30T06:42:18.142201",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1473,
+      "reel_diff": 2.56,
+      "loss_streak": 8
+    },
+    {
+      "spin": 62,
+      "time": "2026-03-30T06:42:39.462573",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1655,
+      "reel_diff": 4.47,
+      "loss_streak": 0
+    },
+    {
+      "spin": 63,
+      "time": "2026-03-30T06:42:51.661617",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.157,
+      "reel_diff": 3.59,
+      "loss_streak": 0
+    },
+    {
+      "spin": 64,
+      "time": "2026-03-30T06:43:12.820135",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.131,
+      "reel_diff": 15.31,
+      "loss_streak": 1
+    },
+    {
+      "spin": 65,
+      "time": "2026-03-30T06:43:25.501694",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1177,
+      "reel_diff": 3.69,
+      "loss_streak": 2
+    },
+    {
+      "spin": 66,
+      "time": "2026-03-30T06:43:37.650042",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1445,
+      "reel_diff": 10.32,
+      "loss_streak": 3
+    },
+    {
+      "spin": 67,
+      "time": "2026-03-30T06:43:49.983824",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1233,
+      "reel_diff": 34.54,
+      "loss_streak": 4
+    },
+    {
+      "spin": 68,
+      "time": "2026-03-30T06:44:02.166203",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1293,
+      "reel_diff": 11.07,
+      "loss_streak": 5
+    },
+    {
+      "spin": 69,
+      "time": "2026-03-30T06:44:14.618264",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1284,
+      "reel_diff": 8.19,
+      "loss_streak": 6
+    },
+    {
+      "spin": 70,
+      "time": "2026-03-30T06:44:27.105826",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1197,
+      "reel_diff": 7.26,
+      "loss_streak": 7
+    },
+    {
+      "spin": 71,
+      "time": "2026-03-30T06:44:39.592983",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1241,
+      "reel_diff": 10.44,
+      "loss_streak": 8
+    },
+    {
+      "spin": 72,
+      "time": "2026-03-30T06:44:51.827248",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1236,
+      "reel_diff": 17.85,
+      "loss_streak": 9
+    },
+    {
+      "spin": 73,
+      "time": "2026-03-30T06:45:04.301816",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1211,
+      "reel_diff": 9.25,
+      "loss_streak": 10
+    },
+    {
+      "spin": 74,
+      "time": "2026-03-30T06:45:17.116269",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1432,
+      "reel_diff": 7.62,
+      "loss_streak": 11
+    },
+    {
+      "spin": 75,
+      "time": "2026-03-30T06:45:29.735454",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1185,
+      "reel_diff": 18.09,
+      "loss_streak": 12
+    },
+    {
+      "spin": 76,
+      "time": "2026-03-30T06:45:41.665247",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.142,
+      "reel_diff": 34.09,
+      "loss_streak": 13
+    },
+    {
+      "spin": 77,
+      "time": "2026-03-30T06:45:53.834038",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.113,
+      "reel_diff": 3.42,
+      "loss_streak": 14
+    },
+    {
+      "spin": 78,
+      "time": "2026-03-30T06:46:15.616891",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.155,
+      "reel_diff": 8.9,
+      "loss_streak": 0
+    },
+    {
+      "spin": 79,
+      "time": "2026-03-30T06:46:28.013088",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1232,
+      "reel_diff": 13.95,
+      "loss_streak": 1
+    },
+    {
+      "spin": 80,
+      "time": "2026-03-30T06:46:40.140396",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1302,
+      "reel_diff": 8.43,
+      "loss_streak": 2
+    },
+    {
+      "spin": 81,
+      "time": "2026-03-30T06:46:52.644647",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.128,
+      "reel_diff": 7.5,
+      "loss_streak": 3
+    },
+    {
+      "spin": 82,
+      "time": "2026-03-30T06:47:05.206988",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1207,
+      "reel_diff": 6.67,
+      "loss_streak": 4
+    },
+    {
+      "spin": 83,
+      "time": "2026-03-30T06:47:18.013600",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1448,
+      "reel_diff": 10.64,
+      "loss_streak": 5
+    },
+    {
+      "spin": 84,
+      "time": "2026-03-30T06:47:30.670445",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1234,
+      "reel_diff": 18.19,
+      "loss_streak": 6
+    },
+    {
+      "spin": 85,
+      "time": "2026-03-30T06:47:42.943761",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1178,
+      "reel_diff": 39.76,
+      "loss_streak": 7
+    },
+    {
+      "spin": 86,
+      "time": "2026-03-30T06:47:55.598871",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1406,
+      "reel_diff": 7.45,
+      "loss_streak": 8
+    },
+    {
+      "spin": 87,
+      "time": "2026-03-30T06:48:08.227404",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1202,
+      "reel_diff": 23.48,
+      "loss_streak": 9
+    },
+    {
+      "spin": 88,
+      "time": "2026-03-30T06:48:20.733090",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1478,
+      "reel_diff": 32.77,
+      "loss_streak": 10
+    },
+    {
+      "spin": 89,
+      "time": "2026-03-30T06:48:33.198567",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.118,
+      "reel_diff": 6.5,
+      "loss_streak": 11
+    },
+    {
+      "spin": 90,
+      "time": "2026-03-30T06:48:54.837075",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.151,
+      "reel_diff": 10.51,
+      "loss_streak": 12
+    },
+    {
+      "spin": 91,
+      "time": "2026-03-30T06:49:07.553652",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1231,
+      "reel_diff": 18.08,
+      "loss_streak": 13
+    },
+    {
+      "spin": 92,
+      "time": "2026-03-30T06:49:20.061322",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.124,
+      "reel_diff": 9.28,
+      "loss_streak": 14
+    },
+    {
+      "spin": 93,
+      "time": "2026-03-30T06:49:32.533341",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1438,
+      "reel_diff": 7.63,
+      "loss_streak": 15
+    },
+    {
+      "spin": 94,
+      "time": "2026-03-30T06:49:45.237326",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1185,
+      "reel_diff": 29.96,
+      "loss_streak": 16
+    },
+    {
+      "spin": 95,
+      "time": "2026-03-30T06:49:57.501865",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1417,
+      "reel_diff": 46.08,
+      "loss_streak": 17
+    },
+    {
+      "spin": 96,
+      "time": "2026-03-30T06:50:09.896684",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1166,
+      "reel_diff": 7.63,
+      "loss_streak": 18
+    },
+    {
+      "spin": 97,
+      "time": "2026-03-30T06:50:31.686231",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1425,
+      "reel_diff": 10.76,
+      "loss_streak": 19
+    },
+    {
+      "spin": 98,
+      "time": "2026-03-30T06:50:44.400434",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1237,
+      "reel_diff": 17.92,
+      "loss_streak": 20
+    },
+    {
+      "spin": 99,
+      "time": "2026-03-30T06:50:56.790691",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1205,
+      "reel_diff": 9.33,
+      "loss_streak": 21
+    },
+    {
+      "spin": 100,
+      "time": "2026-03-30T06:51:09.646069",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1414,
+      "reel_diff": 18.81,
+      "loss_streak": 22
+    },
+    {
+      "spin": 101,
+      "time": "2026-03-30T06:51:22.114859",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1204,
+      "reel_diff": 14.64,
+      "loss_streak": 23
+    },
+    {
+      "spin": 102,
+      "time": "2026-03-30T06:51:34.710555",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.144,
+      "reel_diff": 49.98,
+      "loss_streak": 24
+    },
+    {
+      "spin": 103,
+      "time": "2026-03-30T06:51:47.219990",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1127,
+      "reel_diff": 5.73,
+      "loss_streak": 25
+    },
+    {
+      "spin": 104,
+      "time": "2026-03-30T06:52:09.128287",
+      "hour": 6,
+      "result": "skip",
+      "gold": 0.1194,
+      "reel_diff": 1.88,
+      "loss_streak": 25
+    },
+    {
+      "spin": 105,
+      "time": "2026-03-30T06:52:31.823442",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1175,
+      "reel_diff": 3.97,
+      "loss_streak": 26
+    },
+    {
+      "spin": 106,
+      "time": "2026-03-30T06:52:44.240355",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1417,
+      "reel_diff": 10.65,
+      "loss_streak": 27
+    },
+    {
+      "spin": 107,
+      "time": "2026-03-30T06:52:56.826692",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1236,
+      "reel_diff": 14.02,
+      "loss_streak": 28
+    },
+    {
+      "spin": 108,
+      "time": "2026-03-30T06:53:09.642755",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1172,
+      "reel_diff": 19.3,
+      "loss_streak": 29
+    },
+    {
+      "spin": 109,
+      "time": "2026-03-30T06:53:22.431999",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1338,
+      "reel_diff": 4.75,
+      "loss_streak": 30
+    },
+    {
+      "spin": 110,
+      "time": "2026-03-30T06:53:34.658929",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.12,
+      "reel_diff": 23.58,
+      "loss_streak": 31
+    },
+    {
+      "spin": 111,
+      "time": "2026-03-30T06:53:47.290012",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.141,
+      "reel_diff": 14.32,
+      "loss_streak": 32
+    },
+    {
+      "spin": 112,
+      "time": "2026-03-30T06:53:59.980050",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1237,
+      "reel_diff": 3.12,
+      "loss_streak": 33
+    },
+    {
+      "spin": 113,
+      "time": "2026-03-30T06:54:12.848870",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1203,
+      "reel_diff": 3.29,
+      "loss_streak": 34
+    },
+    {
+      "spin": 114,
+      "time": "2026-03-30T06:54:24.947676",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1655,
+      "reel_diff": 3.04,
+      "loss_streak": 0
+    },
+    {
+      "spin": 115,
+      "time": "2026-03-30T06:54:37.563316",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1189,
+      "reel_diff": 2.03,
+      "loss_streak": 1
+    },
+    {
+      "spin": 116,
+      "time": "2026-03-30T06:54:50.257854",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1232,
+      "reel_diff": 15.67,
+      "loss_streak": 2
+    },
+    {
+      "spin": 117,
+      "time": "2026-03-30T06:55:02.952641",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1351,
+      "reel_diff": 15.23,
+      "loss_streak": 3
+    },
+    {
+      "spin": 118,
+      "time": "2026-03-30T06:55:15.394718",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1175,
+      "reel_diff": 3.77,
+      "loss_streak": 4
+    },
+    {
+      "spin": 119,
+      "time": "2026-03-30T06:55:27.819740",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1552,
+      "reel_diff": 10.75,
+      "loss_streak": 0
+    },
+    {
+      "spin": 120,
+      "time": "2026-03-30T06:55:40.240592",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.123,
+      "reel_diff": 16.49,
+      "loss_streak": 1
+    },
+    {
+      "spin": 121,
+      "time": "2026-03-30T06:55:52.894849",
+      "hour": 6,
+      "result": "skip",
+      "gold": 0.104,
+      "reel_diff": 1.74,
+      "loss_streak": 1
+    },
+    {
+      "spin": 122,
+      "time": "2026-03-30T06:56:14.560346",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1181,
+      "reel_diff": 2.78,
+      "loss_streak": 2
+    },
+    {
+      "spin": 123,
+      "time": "2026-03-30T06:56:36.482788",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1592,
+      "reel_diff": 5.86,
+      "loss_streak": 0
+    },
+    {
+      "spin": 124,
+      "time": "2026-03-30T06:56:49.172859",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1189,
+      "reel_diff": 10.86,
+      "loss_streak": 1
+    },
+    {
+      "spin": 125,
+      "time": "2026-03-30T06:57:02.075234",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1411,
+      "reel_diff": 7.52,
+      "loss_streak": 2
+    },
+    {
+      "spin": 126,
+      "time": "2026-03-30T06:57:15.000088",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1392,
+      "reel_diff": 14.42,
+      "loss_streak": 3
+    },
+    {
+      "spin": 127,
+      "time": "2026-03-30T06:57:27.317911",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1285,
+      "reel_diff": 12.19,
+      "loss_streak": 4
+    },
+    {
+      "spin": 128,
+      "time": "2026-03-30T06:57:40.027553",
+      "hour": 6,
+      "result": "win",
+      "gold": 0.1579,
+      "reel_diff": 10.42,
+      "loss_streak": 0
+    },
+    {
+      "spin": 129,
+      "time": "2026-03-30T06:57:52.347708",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1171,
+      "reel_diff": 2.71,
+      "loss_streak": 1
+    },
+    {
+      "spin": 130,
+      "time": "2026-03-30T06:58:14.157880",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1416,
+      "reel_diff": 7.55,
+      "loss_streak": 2
+    },
+    {
+      "spin": 131,
+      "time": "2026-03-30T06:58:26.587596",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1305,
+      "reel_diff": 13.06,
+      "loss_streak": 3
+    },
+    {
+      "spin": 132,
+      "time": "2026-03-30T06:58:39.653892",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.119,
+      "reel_diff": 3.23,
+      "loss_streak": 4
+    },
+    {
+      "spin": 133,
+      "time": "2026-03-30T06:58:52.089178",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1267,
+      "reel_diff": 15.49,
+      "loss_streak": 5
+    },
+    {
+      "spin": 134,
+      "time": "2026-03-30T06:59:04.569848",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.12,
+      "reel_diff": 9.31,
+      "loss_streak": 6
+    },
+    {
+      "spin": 135,
+      "time": "2026-03-30T06:59:17.186947",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1416,
+      "reel_diff": 31.12,
+      "loss_streak": 7
+    },
+    {
+      "spin": 136,
+      "time": "2026-03-30T06:59:29.778869",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1241,
+      "reel_diff": 6.61,
+      "loss_streak": 8
+    },
+    {
+      "spin": 137,
+      "time": "2026-03-30T06:59:51.055870",
+      "hour": 6,
+      "result": "loss",
+      "gold": 0.1501,
+      "reel_diff": 21.23,
+      "loss_streak": 9
+    },
+    {
+      "spin": 138,
+      "time": "2026-03-30T07:00:03.957980",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1285,
+      "reel_diff": 4.07,
+      "loss_streak": 10
+    },
+    {
+      "spin": 139,
+      "time": "2026-03-30T07:00:16.839168",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1504,
+      "reel_diff": 11.24,
+      "loss_streak": 11
+    },
+    {
+      "spin": 140,
+      "time": "2026-03-30T07:00:29.862931",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1236,
+      "reel_diff": 16.76,
+      "loss_streak": 12
+    },
+    {
+      "spin": 141,
+      "time": "2026-03-30T07:00:42.294962",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1204,
+      "reel_diff": 9.21,
+      "loss_streak": 13
+    },
+    {
+      "spin": 142,
+      "time": "2026-03-30T07:00:55.181133",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1428,
+      "reel_diff": 4.23,
+      "loss_streak": 14
+    },
+    {
+      "spin": 143,
+      "time": "2026-03-30T07:01:07.886272",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1198,
+      "reel_diff": 25.73,
+      "loss_streak": 15
+    },
+    {
+      "spin": 144,
+      "time": "2026-03-30T07:01:20.200497",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.145,
+      "reel_diff": 15.58,
+      "loss_streak": 16
+    },
+    {
+      "spin": 145,
+      "time": "2026-03-30T07:01:32.237178",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1236,
+      "reel_diff": 3.08,
+      "loss_streak": 17
+    },
+    {
+      "spin": 146,
+      "time": "2026-03-30T07:01:45.261304",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1282,
+      "reel_diff": 12.34,
+      "loss_streak": 18
+    },
+    {
+      "spin": 147,
+      "time": "2026-03-30T07:01:57.843894",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1615,
+      "reel_diff": 2.26,
+      "loss_streak": 0
+    },
+    {
+      "spin": 148,
+      "time": "2026-03-30T07:02:10.763387",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1155,
+      "reel_diff": 2.37,
+      "loss_streak": 1
+    },
+    {
+      "spin": 149,
+      "time": "2026-03-30T07:02:32.400168",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1666,
+      "reel_diff": 4.55,
+      "loss_streak": 0
+    },
+    {
+      "spin": 150,
+      "time": "2026-03-30T07:02:45.090035",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1297,
+      "reel_diff": 5.67,
+      "loss_streak": 1
+    },
+    {
+      "spin": 151,
+      "time": "2026-03-30T07:02:57.645716",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1191,
+      "reel_diff": 4.71,
+      "loss_streak": 2
+    },
+    {
+      "spin": 152,
+      "time": "2026-03-30T07:03:10.593364",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1431,
+      "reel_diff": 15.53,
+      "loss_streak": 3
+    },
+    {
+      "spin": 153,
+      "time": "2026-03-30T07:03:23.078605",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1186,
+      "reel_diff": 9.74,
+      "loss_streak": 4
+    },
+    {
+      "spin": 154,
+      "time": "2026-03-30T07:03:35.291437",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1441,
+      "reel_diff": 2.26,
+      "loss_streak": 5
+    },
+    {
+      "spin": 155,
+      "time": "2026-03-30T07:03:47.939702",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1236,
+      "reel_diff": 18.76,
+      "loss_streak": 6
+    },
+    {
+      "spin": 156,
+      "time": "2026-03-30T07:04:10.159810",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1501,
+      "reel_diff": 23.01,
+      "loss_streak": 7
+    },
+    {
+      "spin": 157,
+      "time": "2026-03-30T07:04:22.721043",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1224,
+      "reel_diff": 4.24,
+      "loss_streak": 8
+    },
+    {
+      "spin": 158,
+      "time": "2026-03-30T07:04:35.424893",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1613,
+      "reel_diff": 10.54,
+      "loss_streak": 0
+    },
+    {
+      "spin": 159,
+      "time": "2026-03-30T07:04:48.187648",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1235,
+      "reel_diff": 15.08,
+      "loss_streak": 1
+    },
+    {
+      "spin": 160,
+      "time": "2026-03-30T07:05:00.892325",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1202,
+      "reel_diff": 11.71,
+      "loss_streak": 2
+    },
+    {
+      "spin": 161,
+      "time": "2026-03-30T07:05:13.402842",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1437,
+      "reel_diff": 4.33,
+      "loss_streak": 3
+    },
+    {
+      "spin": 162,
+      "time": "2026-03-30T07:05:25.969566",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.121,
+      "reel_diff": 26.45,
+      "loss_streak": 4
+    },
+    {
+      "spin": 163,
+      "time": "2026-03-30T07:05:38.321600",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1451,
+      "reel_diff": 6.13,
+      "loss_streak": 5
+    },
+    {
+      "spin": 164,
+      "time": "2026-03-30T07:05:50.599425",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.15,
+      "reel_diff": 14.37,
+      "loss_streak": 6
+    },
+    {
+      "spin": 165,
+      "time": "2026-03-30T07:06:02.937164",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1254,
+      "reel_diff": 12.38,
+      "loss_streak": 7
+    },
+    {
+      "spin": 166,
+      "time": "2026-03-30T07:06:15.336101",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1616,
+      "reel_diff": 2.4,
+      "loss_streak": 0
+    },
+    {
+      "spin": 167,
+      "time": "2026-03-30T07:06:27.854321",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1477,
+      "reel_diff": 2.12,
+      "loss_streak": 1
+    },
+    {
+      "spin": 168,
+      "time": "2026-03-30T07:06:48.935010",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1602,
+      "reel_diff": 4.66,
+      "loss_streak": 0
+    },
+    {
+      "spin": 169,
+      "time": "2026-03-30T07:07:01.759188",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1184,
+      "reel_diff": 7.84,
+      "loss_streak": 1
+    },
+    {
+      "spin": 170,
+      "time": "2026-03-30T07:07:14.423055",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1588,
+      "reel_diff": 2.74,
+      "loss_streak": 0
+    },
+    {
+      "spin": 171,
+      "time": "2026-03-30T07:07:27.282809",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.143,
+      "reel_diff": 17.0,
+      "loss_streak": 1
+    },
+    {
+      "spin": 172,
+      "time": "2026-03-30T07:07:39.668272",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1187,
+      "reel_diff": 11.37,
+      "loss_streak": 2
+    },
+    {
+      "spin": 173,
+      "time": "2026-03-30T07:07:52.155162",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1596,
+      "reel_diff": 2.18,
+      "loss_streak": 0
+    },
+    {
+      "spin": 174,
+      "time": "2026-03-30T07:08:04.552599",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1265,
+      "reel_diff": 2.08,
+      "loss_streak": 1
+    },
+    {
+      "spin": 175,
+      "time": "2026-03-30T07:08:26.380143",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1414,
+      "reel_diff": 4.88,
+      "loss_streak": 2
+    },
+    {
+      "spin": 176,
+      "time": "2026-03-30T07:08:38.867806",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1305,
+      "reel_diff": 6.41,
+      "loss_streak": 3
+    },
+    {
+      "spin": 177,
+      "time": "2026-03-30T07:08:51.521156",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1203,
+      "reel_diff": 3.18,
+      "loss_streak": 4
+    },
+    {
+      "spin": 178,
+      "time": "2026-03-30T07:09:04.247811",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.143,
+      "reel_diff": 15.51,
+      "loss_streak": 5
+    },
+    {
+      "spin": 179,
+      "time": "2026-03-30T07:09:16.516004",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1183,
+      "reel_diff": 9.7,
+      "loss_streak": 6
+    },
+    {
+      "spin": 180,
+      "time": "2026-03-30T07:09:28.771834",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1442,
+      "reel_diff": 2.25,
+      "loss_streak": 7
+    },
+    {
+      "spin": 181,
+      "time": "2026-03-30T07:09:41.165174",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1204,
+      "reel_diff": 23.1,
+      "loss_streak": 8
+    },
+    {
+      "spin": 182,
+      "time": "2026-03-30T07:09:53.936437",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1605,
+      "reel_diff": 21.34,
+      "loss_streak": 0
+    },
+    {
+      "spin": 183,
+      "time": "2026-03-30T07:10:07.025401",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1126,
+      "reel_diff": 5.36,
+      "loss_streak": 1
+    },
+    {
+      "spin": 184,
+      "time": "2026-03-30T07:10:28.538920",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1185,
+      "reel_diff": 7.33,
+      "loss_streak": 2
+    },
+    {
+      "spin": 185,
+      "time": "2026-03-30T07:10:50.422403",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1162,
+      "reel_diff": 25.67,
+      "loss_streak": 3
+    },
+    {
+      "spin": 186,
+      "time": "2026-03-30T07:11:03.389792",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1414,
+      "reel_diff": 16.88,
+      "loss_streak": 4
+    },
+    {
+      "spin": 187,
+      "time": "2026-03-30T07:11:15.961510",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1227,
+      "reel_diff": 32.16,
+      "loss_streak": 5
+    },
+    {
+      "spin": 188,
+      "time": "2026-03-30T07:11:28.243285",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1409,
+      "reel_diff": 11.64,
+      "loss_streak": 6
+    },
+    {
+      "spin": 189,
+      "time": "2026-03-30T07:11:40.577369",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.128,
+      "reel_diff": 15.96,
+      "loss_streak": 7
+    },
+    {
+      "spin": 190,
+      "time": "2026-03-30T07:11:53.016931",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1273,
+      "reel_diff": 6.41,
+      "loss_streak": 8
+    },
+    {
+      "spin": 191,
+      "time": "2026-03-30T07:12:05.522061",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1448,
+      "reel_diff": 10.72,
+      "loss_streak": 9
+    },
+    {
+      "spin": 192,
+      "time": "2026-03-30T07:12:18.030248",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1233,
+      "reel_diff": 18.22,
+      "loss_streak": 10
+    },
+    {
+      "spin": 193,
+      "time": "2026-03-30T07:12:30.374507",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1241,
+      "reel_diff": 9.3,
+      "loss_streak": 11
+    },
+    {
+      "spin": 194,
+      "time": "2026-03-30T07:12:42.814711",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.141,
+      "reel_diff": 5.54,
+      "loss_streak": 12
+    },
+    {
+      "spin": 195,
+      "time": "2026-03-30T07:12:54.899567",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1178,
+      "reel_diff": 23.29,
+      "loss_streak": 13
+    },
+    {
+      "spin": 196,
+      "time": "2026-03-30T07:13:07.205427",
+      "hour": 7,
+      "result": "win",
+      "gold": 0.1559,
+      "reel_diff": 20.01,
+      "loss_streak": 0
+    },
+    {
+      "spin": 197,
+      "time": "2026-03-30T07:13:20.107699",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1288,
+      "reel_diff": 2.94,
+      "loss_streak": 1
+    },
+    {
+      "spin": 198,
+      "time": "2026-03-30T07:13:32.771762",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1238,
+      "reel_diff": 3.46,
+      "loss_streak": 2
+    },
+    {
+      "spin": 199,
+      "time": "2026-03-30T07:13:45.290071",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1301,
+      "reel_diff": 26.29,
+      "loss_streak": 3
+    },
+    {
+      "spin": 200,
+      "time": "2026-03-30T07:13:57.965719",
+      "hour": 7,
+      "result": "loss",
+      "gold": 0.1207,
+      "reel_diff": 6.46,
+      "loss_streak": 4
+    }
+  ]
+}
